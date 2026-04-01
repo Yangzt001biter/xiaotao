@@ -1,0 +1,22 @@
+[project]
+name = "xiaotao"
+version = "0.3.0"
+description = "Xiaotao (小涛) — full Claude Code architecture in a personal AI CLI"
+requires-python = ">=3.11"
+dependencies = [
+    "litellm>=1.57",
+    "click>=8.1",
+    "rich>=13.9",
+    "prompt_toolkit>=3.0",
+    "pydantic>=2.10",
+    "pyyaml>=6.0",
+    "tiktoken>=0.8",
+    "duckduckgo-search>=7.0",
+]
+
+[project.scripts]
+xiaotao = "xiaotao.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
